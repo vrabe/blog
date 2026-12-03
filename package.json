@@ -30,7 +30,7 @@
     "astro-matomo": "^1.12.0",
     "autoprefixer": "^10.6.1",
     "collapse-white-space": "^2.1.0",
-    "cssnano": "^9.9.0",
+    "cssnano": "^10.0.1",
     "entities": "^8.1.0",
     "github-slugger": "^2.0.0",
     "hast-util-to-text": "^4.0.2",
